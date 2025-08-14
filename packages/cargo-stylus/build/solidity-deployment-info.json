@@ -1,0 +1,8 @@
+{
+  "network": "arbitrum-sepolia",
+  "deployer_address": "0x1D4684bF07889811980273E8E24494f4D338d6cC",
+  "contract_address": "0x31E324a585B674002fecEC710482813b9E9CcdAd",
+  "transaction_hash": "0xef6068facbff17d30a7e5cce337283119e15360087fc198d18a9a82a58ddafbc",
+  "rpc_url": "https://sepolia-rollup.arbitrum.io/rpc",
+  "deployment_time": "2025-08-14T06:00:39Z"
+}
